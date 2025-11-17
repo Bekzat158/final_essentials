@@ -1,0 +1,30 @@
+[
+    {
+        "timestamp": "2025-11-17T12:08:50.923650",
+        "symptoms": [
+            "neck_pain",
+            "stomach_bleeding",
+            "slurred_speech"
+        ],
+        "primary_diagnosis": "Hepatitis E",
+        "probability": 0.18155124610161072,
+        "alternative_diagnoses": [
+            {
+                "disease": "Hypoglycemia",
+                "probability": 0.1412199093818523
+            },
+            {
+                "disease": "Cervical spondylosis",
+                "probability": 0.06675970448971463
+            },
+            {
+                "disease": "Osteoarthristis",
+                "probability": 0.04920301677001478
+            },
+            {
+                "disease": "Heart attack",
+                "probability": 0.021827087867669136
+            }
+        ]
+    }
+]
